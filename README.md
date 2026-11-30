@@ -20,6 +20,8 @@ You can load the js and css from https://simplelightbox.com/ to have the bigger 
 
 ## Example 
 
+See some examples at https://mirthe.org/blog/2026/11/leiden
+
 Placed for example with a selection of tags:
 
     (photogrid: tags: Amorphis,Tilburg,20200125,fav)
